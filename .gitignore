@@ -5,3 +5,10 @@ myenv/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+.env
+.env.*
+.venv/
+myenv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
